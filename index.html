@@ -383,10 +383,10 @@ footer.site-footer a { color: var(--accent); }
 
   <div class="pr-box">
     <span class="pr-label">PR</span>
-    <p class="pr-lede">2027年から上限が上がると、iDeCoにいくら回すか迷う人も増えそうです。老後資金や資産形成の全体を、FPに無料で相談するという方法もあります。</p>
+    <p class="pr-lede" id="prMatsuiLede">iDeCoは金融機関で手数料が変わります。松井証券は運営管理手数料が0円です（国民年金基金連合会などへの手数料は別途かかります）。2027年1月からは上限が月6.2万円に上がるので、始めるなら口座だけ先に用意しておくとスムーズです。</p>
     <div class="pr-banner pr-cta-wrap">
-      <a href="https://px.a8.net/svt/ejp?a8mat=4BEET1+B5VNNM+4GN2+1NJK7M" rel="nofollow" class="pr-cta">老後資金・資産形成をFPに無料相談！厳選プロが丁寧サポート【ガーデン】</a>
-      <img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4BEET1+B5VNNM+4GN2+1NJK7M" alt="">
+      <a href="https://px.a8.net/svt/ejp?a8mat=4BEET1+AHGVUQ+3XCC+BXIYQ" rel="nofollow" class="pr-cta">松井証券のiDeCoを見る</a>
+      <img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4BEET1+AHGVUQ+3XCC+BXIYQ" alt="">
     </div>
   </div>
 
@@ -492,10 +492,10 @@ footer.site-footer a { color: var(--accent); }
 
   <div class="pr-box">
     <span class="pr-label">PR</span>
-    <p class="pr-lede">iDeCoをこれから始めるなら、毎月かかる手数料と、選べる商品のラインナップを比べて金融機関を選ぶのがポイントです。松井証券のiDeCoは、金融機関に払う運営管理手数料が0円です（国民年金基金連合会などに払う手数料は、どの金融機関でもかかります）。</p>
+    <p class="pr-lede">掛金をいくらにするか、老後資金全体でどう配分するか決められない人は、FPに無料で相談してから決める方法もあります。iDeCoは60歳まで引き出せないので、生活費とのバランスを先に確認しておくと安心です。</p>
     <div class="pr-banner">
-      <a href="https://px.a8.net/svt/ejp?a8mat=4BEET1+AHGVUQ+3XCC+BXIYQ" rel="nofollow" class="pr-cta">松井証券ではじめるiDeCo</a>
-      <img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4BEET1+AHGVUQ+3XCC+BXIYQ" alt="">
+      <a href="https://px.a8.net/svt/ejp?a8mat=4BEET1+B5VNNM+4GN2+1NJK7M" rel="nofollow" class="pr-cta">老後資金・資産形成をFPに無料相談【ガーデン】</a>
+      <img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4BEET1+B5VNNM+4GN2+1NJK7M" alt="">
     </div>
   </div>
 
@@ -780,6 +780,8 @@ footer.site-footer a { color: var(--accent); }
       return '<tr class="' + (isLast ? 'best' : '') + '"><td>' + row[0] + '</td><td class="num">' + row[1] + '</td></tr>';
     }).join('');
 
+    var prEl = document.getElementById('prMatsuiLede');
+    if (prEl) prEl.innerHTML = '<strong>月' + yen(monthly) + 'の掛金なら、年' + yen(r.totalAnnualSaving) + 'の節税見込みです。</strong>iDeCoは金融機関で手数料が変わります。松井証券は運営管理手数料が0円です（国民年金基金連合会などへの手数料は別途かかります）。2027年1月からは上限が月6.2万円に上がるので、始めるなら口座だけ先に用意しておくとスムーズです。';
     var shareText = 'iDeCoの掛金月' + monthly.toLocaleString('ja-JP') + '円をシミュレーションしたら、年間' + yen(r.totalAnnualSaving) + 'の節税になりそうでした\n\niDeCo節税シミュレーター';
     setShareLinks(shareText, 'https://webtools-labs.com/ideco-setsuzei-keisan/');
   }
